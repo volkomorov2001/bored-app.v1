@@ -1,0 +1,42 @@
+body {
+    text-align: center;
+    color: #000000;
+    background-color: #f0f0f0;
+}
+.body_green {
+    background-color: greenyellow;
+}
+
+.bored-text {
+    margin-top: 115px;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 100%;
+}
+
+.generate-lesson {
+    margin-top: 66px;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 100%;
+}
+
+.btn {
+    margin-top: 94px;
+    background-color: #0094FF;
+    color: #FFFFFF;
+    padding: 10px 135px;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 100%;
+    cursor: pointer;
+    border: 3px solid #c20eb3;
+    border-radius: 30px;
+    
+}
+.btn:hover {
+    background-color: #f0f0f0;
+    color: #0094FF;
+    
+
+}
